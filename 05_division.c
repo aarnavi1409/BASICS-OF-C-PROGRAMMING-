@@ -22,3 +22,7 @@ int main()
 
     return 0;
 }
+
+OUTPUT:Enter first number: 20
+Enter second number: 4
+Division = 5.00
