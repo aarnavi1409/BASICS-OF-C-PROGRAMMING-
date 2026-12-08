@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main()
+{
+    float a, b, c, average;
+
+    printf("Enter first number: ");
+    scanf("%f", &a);
+
+    printf("Enter second number: ");
+    scanf("%f", &b);
+
+    printf("Enter third number: ");
+    scanf("%f", &c);
+
+    average = (a + b + c) / 3;
+
+    printf("Average = %.2f", average);
+
+    return 0;
+}
+
+/*
+Output:
+Enter first number: 10
+Enter second number: 20
+Enter third number: 30
+Average = 20.00
+*/
